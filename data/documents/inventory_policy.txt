@@ -1,0 +1,26 @@
+NEXUS AI ERP CRM - INVENTORY POLICY
+
+1. Stock Monitoring
+- Inventory must be monitored in real time.
+- Low-stock products should trigger alerts automatically.
+- Overstock products should be identified for discount campaigns.
+
+2. Restocking Rules
+- High-demand products should maintain safety stock levels.
+- Automatic restocking recommendations require approval.
+- Seasonal demand forecasting should be used for planning.
+
+3. Warehouse Operations
+- Inventory updates must be synchronized with order systems.
+- Damaged products must be flagged immediately.
+- Logistics delays should trigger risk alerts.
+
+4. AI Inventory Automation
+- AI agents can predict future stock demand.
+- AI systems may suggest optimized inventory quantities.
+- High-value inventory changes require manager approval.
+
+5. Festival Planning
+- Festival demand forecasting should start 30 days early.
+- Warehouse capacity must be checked before campaigns.
+- Logistics teams should prepare for peak order periods.

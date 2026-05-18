@@ -1,0 +1,35 @@
+NEXUS AI ERP CRM - SUPPORT FAQ
+
+Q1: Where is my order?
+A:
+Customers can track orders using the order tracking section.
+Delayed orders are escalated to logistics support.
+
+Q2: How can I request a refund?
+A:
+Refund requests can be submitted through customer support.
+Finance team reviews all refund requests.
+
+Q3: What payment methods are supported?
+A:
+Credit cards, debit cards, UPI, and online banking are supported.
+
+Q4: What should I do if a product is damaged?
+A:
+Customers should upload product images and create a support ticket.
+
+Q5: How long does delivery take?
+A:
+Standard delivery usually takes 3 to 7 business days.
+
+Q6: Can I cancel my order?
+A:
+Orders can be canceled before shipment confirmation.
+
+Q7: What happens if delivery is delayed?
+A:
+Logistics team automatically reviews delayed shipments and updates customers.
+
+Q8: How does AI support customers?
+A:
+AI chatbot assists with order tracking, FAQs, refund guidance, and workflow support.

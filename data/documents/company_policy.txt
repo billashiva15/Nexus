@@ -1,0 +1,32 @@
+NEXUS AI ERP CRM - COMPANY POLICY
+
+1. Employee Conduct
+- Employees must maintain professionalism during all business operations.
+- Company information and customer data are confidential.
+- Unauthorized data sharing is strictly prohibited.
+- Employees must follow approval workflows for sensitive operations.
+
+2. Data Security
+- Customer information must never be exposed publicly.
+- API keys, passwords, and financial records must remain encrypted.
+- AI systems must follow company guardrails and security policies.
+
+3. Workflow Automation Policy
+- High-risk automation requires manager or CEO approval.
+- Finance-related automation must be reviewed before execution.
+- Inventory restocking above threshold limits requires approval.
+
+4. AI Usage Policy
+- AI-generated recommendations must be reviewed by department managers.
+- AI systems cannot independently approve financial transactions.
+- AI assistants should maintain business professionalism.
+
+5. Customer Communication
+- Customer complaints must be handled respectfully.
+- Critical support tickets should be escalated immediately.
+- Refunds and cancellations require verification workflows.
+
+6. Audit and Monitoring
+- All workflow actions are logged for auditing.
+- Security violations are monitored continuously.
+- Suspicious activities trigger alerts to management.

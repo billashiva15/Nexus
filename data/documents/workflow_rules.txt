@@ -1,0 +1,35 @@
+NEXUS AI ERP CRM - WORKFLOW RULES
+
+1. Workflow Automation
+- AI workflows automate repetitive business operations.
+- Critical actions require human approval before execution.
+
+2. Approval Requirements
+- Finance workflows require Finance Manager or CEO approval.
+- Inventory restocking above threshold levels requires approval.
+- Marketing campaigns require Sales Manager approval.
+
+3. Audit Logging
+- Every workflow action must be logged.
+- Workflow execution timestamps are stored for auditing.
+- Unauthorized actions trigger security alerts.
+
+4. AI Agent Coordination
+- Workflow Agent coordinates all automation requests.
+- CEO Agent can approve or reject high-risk workflows.
+- MCP tools are used for external integrations.
+
+5. Security Rules
+- Prompt injection attempts must be blocked.
+- Sensitive data exposure is prohibited.
+- AI systems must follow role-based access control.
+
+6. Escalation Rules
+- Critical support issues are escalated automatically.
+- Fraud detection triggers finance investigation workflows.
+- Market crisis alerts notify management immediately.
+
+7. Monitoring and Observability
+- LangSmith tracing monitors AI workflows.
+- Token usage and system performance are logged.
+- AI responses are filtered using guardrails before delivery.

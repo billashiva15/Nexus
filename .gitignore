@@ -1,0 +1,17 @@
+venv/
+node_modules/
+
+.env
+*.db
+
+data/raw_csv/
+data/processed/
+data/vector_store/
+data/logs/
+
+*.mp4
+*.zip
+*.csv
+
+__pycache__/
+.vscode/

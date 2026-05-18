@@ -1,0 +1,25 @@
+NEXUS AI ERP CRM - RETURN POLICY
+
+1. Return Eligibility
+- Customers may request returns within 7 days of delivery.
+- Products must be unused and in original condition.
+- Damaged products are eligible for replacement or refund.
+
+2. Refund Process
+- Refund requests are reviewed by support and finance teams.
+- Approved refunds are processed within 5 business days.
+- Fraudulent refund attempts trigger investigation workflows.
+
+3. Return Exceptions
+- Digital products are non-refundable.
+- Customized items may not be eligible for return.
+- Certain promotional products may have special conditions.
+
+4. Support Workflow
+- Support agents should classify refund tickets by priority.
+- Escalated refund cases require manager approval.
+- AI systems may recommend refund risk levels.
+
+5. Customer Communication
+- Customers must receive status updates for return requests.
+- Delayed refunds should be communicated proactively.

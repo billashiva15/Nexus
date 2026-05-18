@@ -1,0 +1,26 @@
+NEXUS AI ERP CRM - FINANCE RULES
+
+1. Payment Validation
+- Payments above 100000 INR require finance review.
+- Multiple failed payment attempts should trigger fraud alerts.
+- Refund workflows require approval from Finance Manager.
+
+2. Expense Management
+- Department expenses must remain within monthly budgets.
+- High operational expenses should trigger optimization analysis.
+- AI systems can suggest cost reduction opportunities.
+
+3. Financial Risk Monitoring
+- Cash flow deficits should generate high-priority alerts.
+- Revenue decline above 20 percent requires investigation.
+- Suspicious transactions must be escalated immediately.
+
+4. Approval Policies
+- Vendor payments above approval threshold require CEO approval.
+- Automated payment execution must be audited.
+- AI cannot directly transfer money without authorization.
+
+5. Reporting
+- Daily revenue summaries are generated automatically.
+- Weekly finance reports are shared with management.
+- Quarterly profit and loss reports are mandatory.
